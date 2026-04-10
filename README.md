@@ -135,4 +135,6 @@ Learnlytics aims to provide an interactive platform where students can:
 * Gamification (badges, streaks)
 
 ---
+cd learnlytics-ai
+npm run dev
 >>>>>>> 5300b100e55d56bcee9ccfdc6110069a04476068
